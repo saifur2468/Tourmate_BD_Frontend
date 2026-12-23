@@ -31,10 +31,10 @@ export const DASHBOARD_NAV: Record<UserRole, DashboardNavItem[]> = {
   OPERATOR: [
     { label: "Overview", href: "/dashboard/operator", icon: FiGrid },
     { label: "Operator Profile", href: "/dashboard/operator/profile", icon: FiUser },
-    { label: "My Tour Packages", href: "/dashboard/operator/packages", icon: FiBriefcase },
-    { label: "Create Tour Package", href: "/dashboard/operator/packages/create", icon: FiPlusCircle },
+    { label: "My Tour Packages", href: "/dashboard/operator/mytourpackages", icon: FiBriefcase },
+    { label: "Create Tour Package", href: "/dashboard/operator/createtourepackages", icon: FiPlusCircle },
     { label: "Manage Destinations", href: "/dashboard/operator/destinations", icon: FiMapPin },
-    { label: "Manage Bookings", href: "/dashboard/operator/bookings", icon: FiCalendar },
+    { label: "Manage Bookings", href: "/dashboard/operator/managebooking", icon: FiCalendar },
     { label: "Manage Tour Guides", href: "/dashboard/operator/guides", icon: FiUsers },
     { label: "Revenue Reports", href: "/dashboard/operator/reports", icon: FiBarChart2 },
     { label: "Notifications", href: "/dashboard/operator/notifications", icon: FiBell },
